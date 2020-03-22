@@ -1,8 +1,8 @@
 # Sol Rosca (Architecture)
-[ ] Architecture générale
-* Architecture des entités
-* Mécanisme de sélection
-* IA des entités
+* Architecture générale: **ok**
+* Architecture des entités: **ok**
+* Mécanisme de sélection: **ok**
+* IA des entités: 
 * Unités offensives
 * Carte de jeu (map)
 
@@ -11,8 +11,8 @@
 * Mini-carte
 * Affichage des ressources
 * Affichage de la population
-* Panneau de sélection
-* Panneau d'action de la sélection
+* Panneau de sélection: **ok**
+* Panneau d'action de la sélection: **ok**
 
 ## Tristan Seuret (Features)
 * Fog Of War
