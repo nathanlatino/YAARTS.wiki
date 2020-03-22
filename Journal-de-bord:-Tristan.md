@@ -8,7 +8,7 @@
 
 
 ## Reste à faire
-* Continuation de la recherche
+* Poursuite de la recherche
 * Test des différentes solutions
 
 ## Détail
