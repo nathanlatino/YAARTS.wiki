@@ -13,6 +13,5 @@
 ## Reste à faire
 * Travail sur le menu principal et options
 
-## Détail
-
-
+## Détails
+Il y avait un besoin de réadapter l'UI pour l'appliquer à la nouvelle architecture.
