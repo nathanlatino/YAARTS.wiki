@@ -1,17 +1,18 @@
 # Semaine du 16 mars
 
 ## Objectifs
+* Mise en place d'un système pour l'UI dans l'architecture actuelle
 
-* Création d'UI menu (problème avec architecture)
-* Discussion et travail avec Sol Rosca pour l'intégration
 
 ## Fait
-
-* Travail sur le menu principal et options
+* Création d'UI menu (problème avec architecture)
+* Discussion et travail avec Sol Rosca pour l'intégration
+* Modification des tableaux de sélection des unités
+* Modification de gestion des barres de vies
 
 ## Reste à faire
+* Travail sur le menu principal et options
 
 ## Détail
-
 
 
