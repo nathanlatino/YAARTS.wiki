@@ -1,5 +1,7 @@
 # YAARTS
 
+Pour faciliter le développement et depuis que Unity propose la version pro gratuitement aux étudiants, il a été fait le choix d'utiliser Unity Collab: le git intégré de la version pro Unity. Pour faciliter la vie des professeurs, une copie du dossier "Scripts" du projet sera push chaque semaine sur ce repo.
+
 ## Développeurs
 
 * Nathan Latino
@@ -22,7 +24,9 @@ Depuis l'introduction à Unity, de nombreux petits prototypes de mécanismes ont
 
 ## Technologies
 
-Le projet utilise le nouvel Universal Render Pipline (URP). Il permet une utilisation plus flexible et aisée du postprocessing ainsi qu'un gain de performance dans de nombreuses situations.
+* Le projet utilise le nouvel Universal Render Pipline (URP). Il permet une utilisation plus flexible et aisée du postprocessing ainsi qu'un gain de performance dans de nombreuses situations.
+
+* La collaboration se fait avec Unity Collab, service offert dans la version pro d'unity (gratuite depuis le mois de février pour les étudiants).
 
 ## Assets utilisés
 
@@ -69,4 +73,3 @@ Le fait est que nous aimons Unity et nous avons investi dans certains tools et p
     * [ECS Deep dive](https://rams3s.github.io/blog/2019-01-09-ecs-deep-dive/)
     * [Messaging architecture](https://medium.com/@tkomarnicki/messaging-architecture-in-unity-6e6409bdda02)
     * [Message bus pattern](https://github.com/franciscotufro/message-bus-pattern)
-
