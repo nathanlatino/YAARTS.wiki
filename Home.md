@@ -73,3 +73,7 @@ Le fait est que nous aimons Unity et nous avons investi dans certains tools et p
     * [ECS Deep dive](https://rams3s.github.io/blog/2019-01-09-ecs-deep-dive/)
     * [Messaging architecture](https://medium.com/@tkomarnicki/messaging-architecture-in-unity-6e6409bdda02)
     * [Message bus pattern](https://github.com/franciscotufro/message-bus-pattern)
+* **GUI**
+    * [Lets talk rts user interface](https://waywardstrategy.com/2015/05/04/lets-talk-rts-user-interface-part-1-interview-with-dave-pottinger/)
+    * [Building a better rts](http://www.polarorbit.net/2015/03/building-a-better-rts-part-2/)
+    * [Interface position](https://medium.com/@treeform/strategy-game-battle-ui-3b313ffd3769)
