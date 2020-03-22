@@ -16,4 +16,5 @@
 ## Détails
 Recherche sur les UIs de jeu *RTS* et mise en place d'un prototype de panneau générique.
 
-discussion sur l'ui rts : [lets talk rts user interface](https://waywardstrategy.com/2015/05/04/lets-talk-rts-user-interface-part-1-interview-with-dave-pottinger/)
+Discussion sur l'ui rts : [lets talk rts user interface](https://waywardstrategy.com/2015/05/04/lets-talk-rts-user-interface-part-1-interview-with-dave-pottinger/)
+Construit un meilleur RTS : http://www.polarorbit.net/2015/03/building-a-better-rts-part-2/
