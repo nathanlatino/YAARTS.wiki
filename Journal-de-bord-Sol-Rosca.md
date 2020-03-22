@@ -1,26 +1,24 @@
-# Sol: Journal de bord
+# Semaine du 16 mars
 
-## Semaine du 16 mars
-
-### Objectifs
+## Objectifs
 
 * Amélioration du débug et des scénarios de tests
 * Recherche de solution pour le problème de collisions des flèches (ignore collision global)
 
 
-### Fait
+## Fait
 
-* Redaction d'une description de l'architecture
-* Redaction d'une description de l'IA des entités
-* Redaction d'une clarification concernant le projet YARTS (1 "A") fait sur Java l'an passé
-* Liste des assets utlisés
+* Rédaction d'une description de l'architecture
+* Rédaction d'une description de l'IA des entités
+* Rédaction d'une clarification concernant le projet YARTS (1 "A") fait sur Java l'an passé
+* Liste des assets utilisés
 * Amélioration du débug et des scénarios de tests
 
-### Reste à faire
+## Reste à faire
 
 * Recherche de solution pour le problème de collisions des flèches (ignore collision global)
 
-### Analyse du problème des flèches
+## Analyse du problème des flèches
 
 Le problème vient du fait que `Physics.IgnoreCollision` prend deux `collider` et que`Physics.IgnoreLayerCollision` prends deux layers.
 
