@@ -14,4 +14,4 @@
 * Travail sur le menu principal et options
 
 ## Détails
-Il y avait un besoin de réadapter l'UI pour l'appliquer à la nouvelle architecture.
+Recherche sur les UIs de Str et mise en place d'un prototype de panneau générique.
