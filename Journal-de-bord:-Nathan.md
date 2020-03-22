@@ -14,4 +14,4 @@
 * Travail sur le menu principal et options
 
 ## Détails
-Recherche sur les UIs de Str et mise en place d'un prototype de panneau générique.
+Recherche sur les UIs de jeu *RTS* et mise en place d'un prototype de panneau générique.
