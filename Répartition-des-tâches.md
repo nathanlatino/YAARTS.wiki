@@ -1,10 +1,10 @@
 # Sol Rosca (Architecture)
-* <span style="color: green">Architecture générale</span>
-* <span style="color: green">Architecture des entités</span>
-* <span style="color: green">Mécanisme de sélection</span>
-* <span style="color: red">IA des entités</span>
-* <span style="color: red">Unités offensives</span>
-* <span style="color: red">Carte de jeu (map)</span>
+[ ] Architecture générale
+* Architecture des entités
+* Mécanisme de sélection
+* IA des entités
+* Unités offensives
+* Carte de jeu (map)
 
 ## Nathan Latino (GUI)
 * Menu principal
