@@ -45,7 +45,11 @@ Lister les possibilités
 
 **Sol Rosca**
 Problème de collision :
+
 OnCollision ? Tester ne fonctionne pas.
+
 Désactiver les colliders. 
+
 Tester avec stress test.
+
 OnTrigger : une frame après la collision.
