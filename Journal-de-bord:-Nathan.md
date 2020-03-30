@@ -15,3 +15,36 @@
 
 ## Détails
 Recherche sur les UIs de jeu *RTS* et mise en place d'un prototype de panneau générique.
+
+# Semaine du 23 mars
+
+## Objectifs
+* Mise en place de menu principal
+  * New Game
+  * Settings
+  * Exit
+
+## Fait
+* Création d'UI menu
+* Animation dans le menu possible
+* Modifier options
+* Menu de scénario
+
+## Reste à faire
+* Modifier/ajouter options
+* Modifier le style du menu
+* Commencer l'ui pour la minimap
+
+## Détails
+Menu principal créé avec NGUI : assetstore.unity.com/packages/tools/gui/ngui-next-gen-ui-2413
+
+![](https://i.imgur.com/46dcaUT.jpg)
+
+Changement de scénario en partie :
+
+![](https://i.imgur.com/jEhzpyR.png)
+
+GameObject avec le script :
+
+![](https://i.imgur.com/xXcSYZD.png)
+
