@@ -53,3 +53,22 @@ Désactiver les colliders.
 Tester avec stress test.
 
 OnTrigger : une frame après la collision.
+
+# Séance 23.03.2020
+Point séance
+UI :
+* Pas trop d'effet en background
+* NGUI deprecated ?
+* UIElements -> pas le temps
+
+Fog of War :
+* Plus de détails des recherches
+
+Game :
+* Post processing : blur, line,...
+* Basic fps
+* Stress test
+* Collision des flèches documentée
+* Récolteur avec ressources
+
+
