@@ -54,9 +54,11 @@ Comme les deux methodes sont globales, si au temps $t_1$ une entité de l'équip
 ### Bases du système de récolte de ressources
 
 ![](https://i.imgur.com/ez0NVYS.png)
+
 Situation initiale
 
 ![](https://i.imgur.com/UJQaOaV.png)
+
 Après selection des ouvriers et clique droit sur le carré de minerai
 
 
