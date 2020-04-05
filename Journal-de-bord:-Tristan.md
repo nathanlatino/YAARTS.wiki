@@ -1,3 +1,17 @@
+# Semaine du 30 mars
+## Objectif
+Implémentation du Fog Of War
+
+## Fait
+* Première implémentation fonctionnelle du Fog Of War
+![FogOfWarPreview](https://i.ibb.co/YjDcWQg/fogofwar.png)
+
+## Reste à faire
+* Fog Of War semi-transparent
+* Render des batiments/unités uniquement dans le champs de vision
+
+## Détails
+
 # Semaine du 23 mars
 ## Objectif
 Création du Fog Of War
