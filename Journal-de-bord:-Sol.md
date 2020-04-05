@@ -69,3 +69,45 @@ Après selection des ouvriers et clique droit sur le carré de minerai
 * Finition du système de récolte de ressources
 * Diversification des ressources (or et bois)
 * Système de construction de bâtiments
+
+
+# Semaine du 30 mars
+
+### Objectifs
+
+* Correction de toutes les erreurs liées au tir de flèches
+* Refactor du système de stratégies d'attaque
+* Généralisation du système d'attaque/vie: 
+  * Quand une entité offensive clique droit sur une entité offensive ennemie, elle l'attaque
+    * Entité fait des dégâts et possède une spécialisation du système généralisé qui concrétise sa vie 
+  * Quand une entité de production clique droit sur une ressource, elle la récolte
+    * la ressource utilise une spécialisation du système généralisé qui concrétise ses ressources totales
+* Système de fade des corps (+ sang) après un certain temps.
+
+### Fait
+
+* Correction des erreurs générées par les flèches tirées au moment où la cible est tuée.
+* Correction du bug qui faisait spawn des flèches en boucle si l'entité était déplacée au moment de tirer.
+* Il n'est plus possible de spammer le click droit pour attaquer en ignorant le cooldown
+* Mise en place d'un système d'atlas (sous forme de dictionnaire statique où les valeurs sont une structure contenant les données liés à une entité concrète) de préfabs dans la classe `EntityFactory`.
+* Remplacement de l'interface `IAttackStrategy` par une classe abstraite `AttackStrategy` pour éviter la répétition de code dans les méthodes `Attack` et `AttackCallback`. 
+* Refactor du code lié aux attaques qui tendait à s'étaler dans `State`, `AnimationComponent` et `Entity`. Tout est maintenant exclusivement des les concrétisations de `AttackStrategy`
+* Mise en place d'un système de fade des corps. Après n secondes un corps commence une translation vers y négatif pour disparaitre sous le sol. Une fois la translation effectuée, l'entitée est détruite et tout le sang qu'elle a versé sur le champ de bataille fade.
+
+### Reste à faire
+
+* Généralisation du système d'attaque/vie
+
+
+# Semaine du 06 avril
+
+### Objectifs
+
+* Généralisation du système d'attaque/vie: 
+  * Quand une entité offensive clique droit sur une entité offensive ennemie, elle l'attaque
+    * Entité fait des dégâts et possède une spécialisation du système généralisé qui concrétise sa vie 
+  * Quand une entité de production clique droit sur une ressource, elle la récolte
+    * la ressource utilise une spécialisation du système généralisé qui concrétise ses ressources totales
+* Finition du système de récolte de ressources
+* Diversification des ressources (or et bois)
+* Système de construction de bâtiments
