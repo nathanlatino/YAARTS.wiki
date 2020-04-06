@@ -111,3 +111,8 @@ Après selection des ouvriers et clique droit sur le carré de minerai
 * Finition du système de récolte de ressources
 * Diversification des ressources (or et bois)
 * Système de construction de bâtiments
+
+
+### Fait
+
+* 06/04: Refactor CameraRig
