@@ -116,3 +116,5 @@ Après selection des ouvriers et clique droit sur le carré de minerai
 ### Fait
 
 * 06/04: Refactor CameraRig
+* 06/04: Sticky arrows follow body animation
+![](https://i.imgur.com/Bthu340.png)
