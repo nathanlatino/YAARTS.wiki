@@ -19,7 +19,7 @@
 
 ## Détails
 Un menu settings qui peut être caché.
-![](https://i.imgur.com/YJjnsz2.jpg=100x)
+![](https://i.imgur.com/YJjnsz2.jpg=50x)
 
 L'ui ne s'adapte pas aux résolutions. Pour pouvoir tester, il faut build le jeu.
 
