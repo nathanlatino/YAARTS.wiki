@@ -118,3 +118,10 @@ Après selection des ouvriers et clique droit sur le carré de minerai
 * 06/04: Refactor CameraRig
 * 06/04: Sticky arrows follow body animation
 ![](https://i.imgur.com/Bthu340.png)
+
+* 07/04: Wizard, FireBall & bump effect + overall optimisation
+![](https://i.imgur.com/Jeo3bHC.png)
+Build v0.7: 200 vs 200 with 3440x1440, 4x MSAA @ 32fps
+
+
+
