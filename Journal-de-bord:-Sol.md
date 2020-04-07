@@ -122,6 +122,7 @@ Après selection des ouvriers et clique droit sur le carré de minerai
 * 07/04: Wizard, FireBall & bump effect + overall optimisation
 ![](https://i.imgur.com/Jeo3bHC.png)
 Build v0.7: 200 vs 200 with 3440x1440, 4x MSAA @ 32fps
+* 07/04: Animations fine tunning
 
 
 
