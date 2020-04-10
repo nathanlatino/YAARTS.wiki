@@ -127,6 +127,9 @@ Build v0.7: 200 vs 200 with 3440x1440, 4x MSAA @ 32fps
 * 08/04: [Destructeurs/finalizers C# et Unity](https://sometimesicode.wordpress.com/2019/09/08/cs-finalizer-destructor-trap/): Assurer la destruction des objets non `MonoBehaviour` membres d'un objet `MonoBehaviour`
 * 08/04: Refactor Factories + création de Data Objects.
 * 09/04: Refactor `EngagingComponent` (remplacé par une généralisation: `InteractionComponent`) & `HealthComponent` (remplacé par ResourceComponent). `InteractionComponent` Utilise des stratégies qui encapsulent les interaction possible de l'entité (fournies à la construction).
+* 10/04 Classe utilitaire pour faire pop des textes à la volée:
+![](https://i.imgur.com/fKOAu9r.png)
+* Units Spawner: Permet de faire spawn facilement toutes les entités du jeux pendant l'execution
 
 
 
