@@ -129,7 +129,9 @@ Build v0.7: 200 vs 200 with 3440x1440, 4x MSAA @ 32fps
 * 09/04: Refactor `EngagingComponent` (remplacé par une généralisation: `InteractionComponent`) & `HealthComponent` (remplacé par ResourceComponent). `InteractionComponent` Utilise des stratégies qui encapsulent les interaction possible de l'entité (fournies à la construction).
 * 10/04 Classe utilitaire pour faire pop des textes à la volée:
 ![](https://i.imgur.com/fKOAu9r.png)
-* Units Spawner: Permet de faire spawn facilement toutes les entités du jeux pendant l'execution
+* 11/04 Units Spawner: Permet de faire spawn facilement toutes les entités du jeux pendant l'execution.
+* 14/04 Les `GameObject` dynamiques ne sont plus instancés à la racine de la hierarchie mais dans des GO spécifiques.
+
 
 
 
