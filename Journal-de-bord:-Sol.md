@@ -131,6 +131,7 @@ Build v0.7: 200 vs 200 with 3440x1440, 4x MSAA @ 32fps
 ![](https://i.imgur.com/fKOAu9r.png)
 * 11/04 Units Spawner: Permet de faire spawn facilement toutes les entités du jeux pendant l'execution.
 * 14/04 Les `GameObject` dynamiques ne sont plus instancés à la racine de la hierarchie mais dans des GO spécifiques.
+* 14/04 Le sang coule dans la direction de la frappe sur la cible (Melee et distance). 
 
 
 
