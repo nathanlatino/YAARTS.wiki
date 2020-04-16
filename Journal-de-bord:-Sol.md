@@ -134,7 +134,7 @@ Build v0.7: 200 vs 200 with 3440x1440, 4x MSAA @ 32fps
 * 14/04 Le sang coule dans la direction de la frappe sur la cible (Melee et distance). 
 * 14/04 Ajout d'un système de gestion de la vitesse du temps qui passe (Slow motion).
 * 16/04 Optimisation des effets de particules et mise en place d'un système d'object pooling pour les projectiles
-* 16/04 Ajout d'un effet particulier lorsqu'un mage tue une entité:
+* 16/04 Ajout d'un effet particulier lorsqu'un mage tue une entité (en plus de l'explosion):
 
 ![](https://i.imgur.com/LUZ0LB0.jpg)
 
