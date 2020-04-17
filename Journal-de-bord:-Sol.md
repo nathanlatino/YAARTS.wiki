@@ -138,11 +138,16 @@ Build v0.7: 200 vs 200 with 3440x1440, 4x MSAA @ 32fps
 
 ![](https://i.imgur.com/LUZ0LB0.jpg)
 
-* 17/04 Création du `Collectable` Tree (Type d'entité variant des `Characters` uniquement par sa composition de `Components`). Peut être collecté par les ouvriers. Lorsqu'un ouvrier le touche avec sa hache, des particules analogues au sang sont émises (copeaux de bois), une animation le faisant vaciller est jouée et l'ouvrier puise un certain nombre de points de ressource de l'arbre. De plus, aléatoirement, lorsqu'il est collecté, des feuilles tombent de l'arbre. Une fois que les ressources de l'arbre sont épuisées, ce dernier chute au sol et laisse sa place à une souche. Au bout d'un certain temps, l'arbre disparaît.
+* 17/04 Création du `Collectable` Tree (Type d'entité variant des `Characters` uniquement par sa composition de `Components`). Peut être collecté par les ouvriers. Lorsqu'un ouvrier le touche avec sa hache, des particules analogues au sang sont émises (copeaux de bois), une animation le faisant vaciller est jouée et l'ouvrier puise un certain nombre de points de ressource de l'arbre. De plus, aléatoirement, lorsqu'il est collecté, des feuilles tombent de l'arbre. Une fois que les ressources de l'arbre sont épuisées, ce dernier chute au sol et laisse sa place à une souche. Au bout d'un certain temps, l'arbre disparaît:
+
+![](https://i.imgur.com/Ene5SjL.png)
 
 * 17/04 Diversification aléatoire lors de l'instanciation d'un `Tree`. 4 Modèles different sont possibles en plus d'une rotation aléatoire et de légers tweaks sur la scale.
 
-* 17/04 Création d'un scénario (dans la classe `ScenarioManager`) qui génère procéduralement une forêt:
+* 17/04 Génération procédurale sommaire d'une forêt:
+
+![](https://i.imgur.com/bSk2x2M.png)
+
 
 
 
