@@ -150,6 +150,10 @@ Build v0.7: 200 vs 200 with 3440x1440, 4x MSAA @ 32fps
 
 ![](https://i.imgur.com/ALazJ3O.png)
 
+* 18/04 Mise en place d'une carte "jouable":
+
+![](https://i.imgur.com/fDYI9vR.jpg)
+
 
 
 
