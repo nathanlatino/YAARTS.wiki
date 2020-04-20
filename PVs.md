@@ -54,7 +54,7 @@ Tester avec stress test.
 
 OnTrigger : une frame après la collision.
 
-# Séance 23.03.2020
+# Séance 30.03.2020
 Point séance
 UI :
 * Pas trop d'effet en background
