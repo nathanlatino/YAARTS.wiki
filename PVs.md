@@ -71,4 +71,15 @@ Game :
 * Collision des flèches documentée
 * Récolteur avec ressources
 
-
+# Séance 06.03.2020
+Point séance
+Fog of war :
+* Implémentation
+Game : 
+* effet sang
+* Amélioration des récoltes
+UI :
+* Option supplémentaire
+  * Résolution
+  * Qualité
+  * Full screen
