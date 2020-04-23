@@ -154,6 +154,8 @@ Build v0.7: 200 vs 200 with 3440x1440, 4x MSAA @ 32fps
 
 ![](https://i.imgur.com/fDYI9vR.jpg)
 
+* 23/04 Remplacement des noms de classes, types d'entités et type de joueurs par des énumérations
+
 
 
 
