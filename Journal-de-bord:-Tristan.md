@@ -1,3 +1,15 @@
+# Semaine du 20 avril
+## Objectif
+Implémentation du Fog Of War dans le projet concret
+
+## Fait
+* Implémentation du Fog Of War dans le projet concret
+
+## Reste à faire
+* Fix final
+
+## Détail
+
 # Semaine du 6 avril
 ## Objectif
 Implémentation du Fog Of War
