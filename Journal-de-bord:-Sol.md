@@ -154,10 +154,15 @@ Build v0.7: 200 vs 200 with 3440x1440, 4x MSAA @ 32fps
 
 ![](https://i.imgur.com/fDYI9vR.jpg)
 
+* 19/04 Mise en place des entités de type batiment + gestion des dégats:
+![](https://i.imgur.com/k5ilBx3.png)
+* 20,21,22/04 Intégration + optimisation du Fog of War:
+![](https://i.imgur.com/UhQ1Xfg.jpg)
+
 * 23/04 Remplacement des noms de classes, types d'entités et type de joueurs par des énumérations
 * 25/04 + 26/04 Refactor du système de components pour un système qui s'intègre mieux dans l'écosystème Unity.
 * 28/04 Si elles ont le choix les unités offensives favorisent l'attaque d'entités mobiles vs les structures:
-https://i.imgur.com/7Vc13xM.png
+![](https://i.imgur.com/7Vc13xM.png)
 
 
 
