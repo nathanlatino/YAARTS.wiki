@@ -155,6 +155,11 @@ Build v0.7: 200 vs 200 with 3440x1440, 4x MSAA @ 32fps
 ![](https://i.imgur.com/fDYI9vR.jpg)
 
 * 23/04 Remplacement des noms de classes, types d'entités et type de joueurs par des énumérations
+* 25/04 + 26/04 Refactor du système de components pour un système qui s'intègre mieux dans l'écosystème Unity.
+* 28/04 Si elles ont le choix les unités offensives favorisent l'attaque d'entités mobiles vs les structures:
+https://i.imgur.com/7Vc13xM.png
+
+
 
 
 
